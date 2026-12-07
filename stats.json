@@ -1,11 +1,11 @@
 {
-  "pypiDownloads": 464737,
-  "githubDownloads": 1010,
+  "pypiDownloads": 464739,
+  "githubDownloads": 1028,
   "schemaVersion": 1,
   "label": "PyPI Downloads",
-  "message": "464,737",
+  "message": "464,739",
   "color": "blue",
   "github_label": "GitHub Downloads",
-  "github_message": "1,010",
+  "github_message": "1,028",
   "github_color": "green"
 }
